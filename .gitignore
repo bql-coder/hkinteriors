@@ -1,0 +1,10 @@
+node_modules/
+.agent/
+.agents/
+.claude/
+.codex/
+.cursor/
+.gemini/
+.opencode/
+impeccable/
+package-lock.json
